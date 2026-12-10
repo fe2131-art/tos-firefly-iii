@@ -1,0 +1,119 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Firefly III image (fireflyiii/core on
+    # Docker Hub, the project's own image),
+    # version-pinned to the version-6.7.15 tag for
+    # amd64 and arm64 (verified from the registry
+    # index), not latest. A personal finance manager
+    # (accounts, budgets, bills, reports) in one
+    # container. Upstream's default stack adds a
+    # MariaDB container, but the official FAQ
+    # documents SQLite as a supported alternative:
+    # set DB_CONNECTION=sqlite, drop the db service
+    # and mount storage/database (done below). The
+    # image entrypoint then creates and migrates the
+    # SQLite database itself. SQLite suits personal
+    # or small household use; it is not the setup
+    # for many simultaneous users. The separate
+    # Firefly III data importer is not included.
+    # The OAuth (Passport) keys the entrypoint
+    # generates live in the container's storage
+    # folder, not the data folder, so they are
+    # regenerated when the container is recreated
+    # and personal access tokens issued before
+    # that stop working; the accounts and finances
+    # themselves are unaffected.
+    image: fireflyiii/core:version-6.7.15
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds the SQLite
+      # database (database/, mounted at the image's
+      # storage/database, as the official FAQ
+      # prescribes for SQLite) and uploaded files
+      # (upload/, mounted at storage/upload, the
+      # volume the image declares). The generated
+      # secret files (.app_key, .cron_token, see the
+      # entrypoint below) also live in database/.
+      # Mounting the TOS data folder keeps the
+      # finances across restarts and upgrades; back
+      # it up with the rest of the NAS data. Empty
+      # folders are safe: the image creates the
+      # database on first start (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data/database:/var/www/html/storage/database
+      - /Volume1/DockerAppData/__APP_ID__/data/upload:/var/www/html/storage/upload
+    # Web UI / API port only (8080 inside the
+    # container). The image also exposes 8443
+    # (HTTPS, off by default) and 9000 (PHP-FPM);
+    # neither is published.
+    ports:
+      - "18196:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - APP_ENV=production
+      - APP_DEBUG=false
+      # Embedded SQLite, no external database (see
+      # the image comment above). No DB_HOST /
+      # DB_USERNAME / DB_PASSWORD are set, exactly
+      # as the official FAQ prescribes.
+      - DB_CONNECTION=sqlite
+      # SITE_OWNER and APP_URL are left unset: the
+      # code defaults are empty / http://localhost,
+      # and no owner address or public URL is known
+      # at packaging time. Mail sending is likewise
+      # not configured (the upstream default logs
+      # mail instead of sending it), so password
+      # reset by email does not work out of the box.
+    # Firefly III needs an APP_KEY (exactly 32
+    # characters, encrypts sessions and sensitive
+    # data) and a STATIC_CRON_TOKEN (exactly 32
+    # characters, authenticates the daily cron
+    # endpoint). Shipping fixed values would ship
+    # known secrets, so this entrypoint wrapper
+    # generates both at random on first start,
+    # saves them as .app_key and .cron_token in
+    # the TOS data folder (database/, mode 600)
+    # and exports them; later starts reuse those
+    # files. No credential is packaged. Keep both
+    # files private and backed up with the
+    # database: without .app_key the encrypted
+    # data cannot be read. Upstream runs the cron
+    # endpoint from a separate cron container;
+    # here a background loop inside this container
+    # calls it once shortly after each start and
+    # then daily, so recurring transactions and
+    # auto-budgets keep working in the single
+    # container. Then it execs the image's own
+    # entrypoint and init unchanged. There is no
+    # default user: register immediately after
+    # installing, the first user becomes the owner
+    # (disclosed in the .lang).
+    entrypoint: ["sh", "-c", "for f in .app_key .cron_token; do if [ ! -s /var/www/html/storage/database/$$f ]; then head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /var/www/html/storage/database/$$f && chmod 600 /var/www/html/storage/database/$$f; fi; done; APP_KEY=$$(cat /var/www/html/storage/database/.app_key); STATIC_CRON_TOKEN=$$(cat /var/www/html/storage/database/.cron_token); export APP_KEY STATIC_CRON_TOKEN; (sleep 600; while true; do curl --noproxy '*' -fsS -o /dev/null http://127.0.0.1:8080/api/v1/cron/$$STATIC_CRON_TOKEN || true; sleep 86400; done) & exec docker-php-serversideup-entrypoint /init"]
+    # The connection is plain HTTP without
+    # encryption and the app holds financial data,
+    # so use it only on a trusted LAN and never
+    # expose it to the internet (see the .lang,
+    # disclosed in all 26 languages).
+    healthcheck:
+      # HTTP probe of / over curl (present in the
+      # image; wget is not). / redirects to the
+      # login or registration page once Firefly III
+      # is serving, which curl -f accepts (only
+      # 4xx/5xx fail). Proxy variables are unset
+      # first so the probe always goes directly to
+      # loopback even if the host environment
+      # defines a proxy. Verified live: exit 0
+      # against the running server, exit 1 against
+      # a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS -o /dev/null http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18196
+    protocol: http

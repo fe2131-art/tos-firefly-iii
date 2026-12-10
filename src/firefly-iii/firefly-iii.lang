@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Firefly III TOS 7 Docker application.
+# File name MUST be: firefly-iii.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III 是运行在您的 TerraMaster NAS 单个容器中的个人财务管理工具（账户、预算、账单和报表），带 Web 界面，基于官方 fireflyiii/core Docker Hub 容器镜像打包（AGPL-3.0-or-later）。它在应用数据文件夹中使用内嵌 SQLite 数据库和上传文件，无需外部数据库；SQLite 适合个人或小家庭使用，单独的数据导入工具未包含在内。未打包任何凭据：请在安装后立即注册，第一个用户将成为所有者，此后注册仍保持开放，其他用户拥有各自独立的数据。定期交易每天在容器内自动运行。它通过未加密的明文 HTTP 保存财务数据：请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 289 MB。"
+
+[zh-hk]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III 是運行在您的 TerraMaster NAS 單個容器中的個人財務管理工具（帳戶、預算、帳單和報表），帶 Web 界面，基於官方 fireflyiii/core Docker Hub 容器映像打包（AGPL-3.0-or-later）。它在應用程式資料夾中使用內嵌 SQLite 資料庫和上傳檔案，無需外部資料庫；SQLite 適合個人或小家庭使用，單獨的資料匯入工具未包含在內。未打包任何憑據：請在安裝後立即註冊，第一個用戶將成為擁有者，此後註冊仍保持開放，其他用戶擁有各自獨立的資料。定期交易每天在容器內自動運行。它透過未加密的明文 HTTP 保存財務資料：請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 289 MB。"
+
+[en-us]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III is a personal finance manager (accounts, budgets, bills and reports) with a web interface, all in a single container on your TerraMaster NAS, packaged from the official fireflyiii/core Docker Hub container image (AGPL-3.0-or-later). It uses an embedded SQLite database and uploaded files in the app data folder, so no external database is needed; SQLite suits personal or small household use, and the separate data importer is not included. No credential is packaged: register immediately after installing, the first user becomes the owner, and registration stays open for other users with their own separate data. Recurring transactions run daily inside the container. It holds financial data over plain HTTP without encryption: use it only on a trusted LAN and never expose it to the internet. First download about 289 MB."
+
+[ko-kr]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III는 TerraMaster NAS의 단일 컨테이너에서 실행되는 개인 재무 관리 도구(계정, 예산, 청구서, 보고서)로 웹 인터페이스를 갖추고 있으며, 공식 fireflyiii/core Docker Hub 컨테이너 이미지(AGPL-3.0-or-later)로 패키징되었습니다. 앱 데이터 폴더에 내장 SQLite 데이터베이스와 업로드 파일을 사용하므로 외부 데이터베이스가 필요 없습니다. SQLite는 개인 또는 소규모 가정 사용에 적합하며, 별도의 데이터 가져오기 도구는 포함되지 않습니다. 자격 증명이 패키징되어 있지 않으므로 설치 후 즉시 등록하십시오. 첫 번째 사용자가 소유자가 되며, 이후에도 등록은 열려 있어 다른 사용자는 각자 분리된 데이터를 갖습니다. 반복 거래는 컨테이너 안에서 매일 실행됩니다. 암호화되지 않은 평문 HTTP로 재무 데이터를 다루므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드 약 289 MB."
+
+[ja-jp]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III は、TerraMaster NAS 上の単一コンテナで動作する個人財務管理ツール（口座、予算、請求、レポート）で Web インターフェースを備え、公式 fireflyiii/core Docker Hub コンテナイメージ（AGPL-3.0-or-later）からパッケージ化されています。アプリデータフォルダ内の組み込み SQLite データベースとアップロードファイルを使うため外部データベースは不要です。SQLite は個人または小規模な家庭利用に適しており、別製品のデータインポーターは含まれていません。認証情報は同梱されていないため、インストール直後に登録してください。最初のユーザーがオーナーになり、その後も登録は開いたままで、他のユーザーはそれぞれ分離されたデータを持ちます。定期取引はコンテナ内で毎日実行されます。財務データを暗号化されていない平文 HTTP で扱うため、信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。初回ダウンロード約 289 MB。"
+
+[de-de]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III ist eine persönliche Finanzverwaltung (Konten, Budgets, Rechnungen und Berichte) mit Weboberfläche in einem einzigen Container auf Ihrem TerraMaster NAS, paketiert aus dem offiziellen fireflyiii/core Docker-Hub-Container-Image (AGPL-3.0-or-later). Sie nutzt eine eingebettete SQLite-Datenbank und hochgeladene Dateien im App-Datenordner, sodass keine externe Datenbank nötig ist; SQLite eignet sich für persönliche oder kleine Haushaltsnutzung, und der separate Datenimporter ist nicht enthalten. Es sind keine Zugangsdaten paketiert: Registrieren Sie sich sofort nach der Installation, der erste Benutzer wird Eigentümer, und die Registrierung bleibt für andere Benutzer mit eigenen getrennten Daten offen. Wiederkehrende Buchungen laufen täglich im Container. Finanzdaten laufen über unverschlüsseltes HTTP: nur in einem vertrauenswürdigen LAN verwenden und niemals ins Internet exponieren. Erster Download ca. 289 MB."
+
+[fr-fr]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III est un gestionnaire de finances personnelles (comptes, budgets, factures et rapports) avec interface web, dans un seul conteneur sur votre NAS TerraMaster, empaqueté à partir de l'image de conteneur officielle fireflyiii/core de Docker Hub (AGPL-3.0-or-later). Il utilise une base SQLite intégrée et les fichiers téléversés dans le dossier de données de l'application, donc aucune base externe n'est requise ; SQLite convient à un usage personnel ou familial réduit, et l'importateur de données séparé n'est pas inclus. Aucun identifiant n'est fourni : inscrivez-vous immédiatement après l'installation, le premier utilisateur devient le propriétaire, et l'inscription reste ouverte pour d'autres utilisateurs avec leurs propres données séparées. Les transactions récurrentes s'exécutent chaque jour dans le conteneur. Les données financières transitent en HTTP simple sans chiffrement : à utiliser uniquement sur un LAN de confiance et ne jamais l'exposer à internet. Premier téléchargement environ 289 Mo."
+
+[it-it]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III è un gestore di finanze personali (conti, budget, bollette e report) con interfaccia web, in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine container ufficiale fireflyiii/core di Docker Hub (AGPL-3.0-or-later). Usa un database SQLite incorporato e i file caricati nella cartella dati dell'app, quindi non serve un database esterno; SQLite è adatto a uso personale o familiare ridotto, e l'importatore dati separato non è incluso. Nessuna credenziale è inclusa: registrati subito dopo l'installazione, il primo utente diventa il proprietario e la registrazione resta aperta per altri utenti con dati separati. Le transazioni ricorrenti vengono eseguite ogni giorno nel container. I dati finanziari viaggiano in HTTP semplice senza cifratura: usalo solo su una LAN fidata e non esporlo mai a internet. Primo download circa 289 MB."
+
+[es-es]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III es un gestor de finanzas personales (cuentas, presupuestos, facturas e informes) con interfaz web, en un único contenedor en su NAS TerraMaster, empaquetado desde la imagen de contenedor oficial fireflyiii/core de Docker Hub (AGPL-3.0-or-later). Usa una base de datos SQLite integrada y los archivos subidos en la carpeta de datos de la aplicación, así que no se necesita una base externa; SQLite es adecuado para uso personal o doméstico reducido, y el importador de datos separado no está incluido. No se incluye ninguna credencial: regístrese inmediatamente después de instalar, el primer usuario se convierte en propietario y el registro permanece abierto para otros usuarios con sus propios datos separados. Las transacciones recurrentes se ejecutan a diario dentro del contenedor. Los datos financieros viajan por HTTP simple sin cifrado: úselo solo en una LAN de confianza y nunca lo exponga a internet. Primera descarga de unos 289 MB."
+
+[hu-hu]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "A Firefly III személyes pénzügykezelő (számlák, költségvetések, számlák és jelentések) webes felülettel, egyetlen konténerben a TerraMaster NAS-án, a hivatalos fireflyiii/core Docker Hub konténerképből csomagolva (AGPL-3.0-or-later). Beágyazott SQLite adatbázist és feltöltött fájlokat használ az alkalmazás adatkönyvtárában, így külső adatbázis nem szükséges; az SQLite személyes vagy kis háztartási használatra alkalmas, a külön adatimportáló nincs mellékelve. Nincs csomagolt hitelesítő adat: telepítés után azonnal regisztráljon, az első felhasználó lesz a tulajdonos, és a regisztráció nyitva marad más felhasználók számára, saját elkülönített adatokkal. Az ismétlődő tranzakciók naponta lefutnak a konténerben. A pénzügyi adatok titkosítatlan HTTP-n keresztül haladnak: csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. Első letöltés kb. 289 MB."
+
+[pl-pl]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III to menedżer finansów osobistych (konta, budżety, rachunki i raporty) z interfejsem webowym, w jednym kontenerze na Twoim NAS TerraMaster, spakowany z oficjalnego obrazu kontenera fireflyiii/core z Docker Hub (AGPL-3.0-or-later). Używa wbudowanej bazy SQLite i przesłanych plików w folderze danych aplikacji, więc zewnętrzna baza nie jest potrzebna; SQLite nadaje się do użytku osobistego lub małego gospodarstwa domowego, a osobny importer danych nie jest dołączony. Nie dołączono żadnych danych logowania: zarejestruj się natychmiast po instalacji, pierwszy użytkownik staje się właścicielem, a rejestracja pozostaje otwarta dla innych użytkowników z własnymi, oddzielnymi danymi. Transakcje cykliczne wykonują się codziennie w kontenerze. Dane finansowe są przesyłane przez zwykłe HTTP bez szyfrowania: używaj tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 289 MB."
+
+[tr-tr]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan, web arayüzlü bir kişisel finans yöneticisidir (hesaplar, bütçeler, faturalar ve raporlar) ve resmi fireflyiii/core Docker Hub kapsayıcı görüntüsünden paketlenmiştir (AGPL-3.0-or-later). Uygulama veri klasöründe gömülü SQLite veritabanı ve yüklenen dosyaları kullanır, bu nedenle harici veritabanı gerekmez; SQLite kişisel veya küçük ev kullanımı için uygundur ve ayrı veri içe aktarıcı dahil değildir. Hiçbir kimlik bilgisi paketlenmemiştir: kurulumdan hemen sonra kaydolun, ilk kullanıcı sahip olur ve kayıt, kendi ayrı verilerine sahip diğer kullanıcılar için açık kalır. Yinelenen işlemler kapsayıcı içinde her gün çalışır. Finansal veriler şifrelemesiz düz HTTP üzerinden taşınır: yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 289 MB."
+
+[ru-ru]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III — менеджер личных финансов (счета, бюджеты, счета к оплате и отчёты) с веб-интерфейсом в одном контейнере на вашем TerraMaster NAS, упакованный из официального образа контейнера fireflyiii/core с Docker Hub (AGPL-3.0-or-later). Он использует встроенную базу SQLite и загруженные файлы в папке данных приложения, поэтому внешняя база не нужна; SQLite подходит для личного или небольшого домашнего использования, а отдельный импортёр данных не включён. Учётные данные не упакованы: зарегистрируйтесь сразу после установки, первый пользователь станет владельцем, а регистрация останется открытой для других пользователей с их отдельными данными. Повторяющиеся транзакции выполняются ежедневно внутри контейнера. Финансовые данные передаются по обычному HTTP без шифрования: используйте только в доверенной LAN и никогда не открывайте в интернет. Первая загрузка около 289 МБ."
+
+[pt-pt]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "O Firefly III é um gestor de finanças pessoais (contas, orçamentos, faturas e relatórios) com interface web, num único contentor no seu NAS TerraMaster, empacotado a partir da imagem de contentor oficial fireflyiii/core do Docker Hub (AGPL-3.0-or-later). Usa uma base de dados SQLite incorporada e os ficheiros carregados na pasta de dados da aplicação, pelo que não é necessária uma base externa; o SQLite é adequado para uso pessoal ou doméstico reduzido, e o importador de dados separado não está incluído. Nenhuma credencial está incluída: registe-se imediatamente após a instalação, o primeiro utilizador torna-se o proprietário e o registo permanece aberto para outros utilizadores com os seus próprios dados separados. As transações recorrentes são executadas diariamente dentro do contentor. Os dados financeiros viajam por HTTP simples sem encriptação: use apenas numa LAN de confiança e nunca o exponha à internet. Primeira transferência de cerca de 289 MB."
+
+[cs-cz]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III je správce osobních financí (účty, rozpočty, účty k platbě a sestavy) s webovým rozhraním v jediném kontejneru na vašem NAS TerraMaster, zabalený z oficiálního obrazu kontejneru fireflyiii/core z Docker Hub (AGPL-3.0-or-later). Používá vestavěnou databázi SQLite a nahrané soubory ve složce dat aplikace, takže externí databáze není potřeba; SQLite je vhodná pro osobní nebo malé domácí použití a samostatný importér dat není součástí. Žádné přihlašovací údaje nejsou zabaleny: zaregistrujte se ihned po instalaci, první uživatel se stane vlastníkem a registrace zůstává otevřená pro další uživatele s vlastními oddělenými daty. Opakované transakce běží denně uvnitř kontejneru. Finanční data putují přes prosté HTTP bez šifrování: používejte pouze v důvěryhodné LAN a nikdy nevystavujte internetu. První stažení asi 289 MB."
+
+[da-dk]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III er en personlig økonomistyring (konti, budgetter, regninger og rapporter) med webgrænseflade i en enkelt container på din TerraMaster NAS, pakket fra det officielle fireflyiii/core Docker Hub-containerimage (AGPL-3.0-or-later). Den bruger en indlejret SQLite-database og uploadede filer i appens datamappe, så der er ikke brug for en ekstern database; SQLite passer til personlig eller lille husstandsbrug, og den separate dataimportør er ikke inkluderet. Ingen legitimationsoplysninger er pakket: registrer dig umiddelbart efter installationen, den første bruger bliver ejeren, og registreringen forbliver åben for andre brugere med deres egne separate data. Tilbagevendende transaktioner kører dagligt inde i containeren. Finansielle data sendes over almindelig HTTP uden kryptering: brug kun på et betroet LAN og eksponer det aldrig til internettet. Første download ca. 289 MB."
+
+[nl-nl]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III is een persoonlijke financiebeheerder (rekeningen, budgetten, rekeningen en rapporten) met webinterface in één container op uw TerraMaster NAS, verpakt vanuit de officiële fireflyiii/core Docker Hub-containerimage (AGPL-3.0-or-later). Het gebruikt een ingebedde SQLite-database en geüploade bestanden in de app-datamap, dus er is geen externe database nodig; SQLite is geschikt voor persoonlijk of klein huishoudelijk gebruik en de aparte data-importeur is niet inbegrepen. Er zijn geen inloggegevens verpakt: registreer direct na installatie, de eerste gebruiker wordt de eigenaar en registratie blijft open voor andere gebruikers met hun eigen gescheiden gegevens. Terugkerende transacties draaien dagelijks in de container. Financiële gegevens gaan over gewone HTTP zonder versleuteling: gebruik alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 289 MB."
+
+[nb-no]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III er en personlig økonomistyring (kontoer, budsjetter, regninger og rapporter) med webgrensesnitt i én container på din TerraMaster NAS, pakket fra det offisielle fireflyiii/core Docker Hub-containerbildet (AGPL-3.0-or-later). Den bruker en innebygd SQLite-database og opplastede filer i appens datamappe, så ingen ekstern database er nødvendig; SQLite passer til personlig eller liten husholdningsbruk, og den separate dataimportøren er ikke inkludert. Ingen legitimasjon er pakket: registrer deg umiddelbart etter installasjonen, den første brukeren blir eieren, og registreringen forblir åpen for andre brukere med egne separate data. Gjentakende transaksjoner kjører daglig inne i containeren. Finansielle data sendes over vanlig HTTP uten kryptering: bruk kun på et pålitelig LAN og eksponer det aldri til internett. Første nedlasting ca. 289 MB."
+
+[sv-se]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III är en personlig ekonomihanterare (konton, budgetar, räkningar och rapporter) med webbgränssnitt i en enda container på din TerraMaster NAS, paketerad från den officiella fireflyiii/core Docker Hub-containerbilden (AGPL-3.0-or-later). Den använder en inbäddad SQLite-databas och uppladdade filer i appens datamapp, så ingen extern databas behövs; SQLite passar för personligt eller litet hushållsbruk, och den separata dataimportören ingår inte. Inga inloggningsuppgifter är paketerade: registrera dig direkt efter installationen, den första användaren blir ägaren, och registreringen förblir öppen för andra användare med egna separata data. Återkommande transaktioner körs dagligen i containern. Finansiella data skickas över vanlig HTTP utan kryptering: använd endast på ett pålitligt LAN och exponera det aldrig mot internet. Första nedladdning ca 289 MB."
+
+[el-gr]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Το Firefly III είναι διαχειριστής προσωπικών οικονομικών (λογαριασμοί, προϋπολογισμοί, λογαριασμοί πληρωμής και αναφορές) με διεπαφή ιστού, σε ένα μόνο κοντέινερ στο TerraMaster NAS σας, συσκευασμένο από την επίσημη εικόνα κοντέινερ fireflyiii/core του Docker Hub (AGPL-3.0-or-later). Χρησιμοποιεί ενσωματωμένη βάση SQLite και μεταφορτωμένα αρχεία στον φάκελο δεδομένων της εφαρμογής, οπότε δεν χρειάζεται εξωτερική βάση· η SQLite ταιριάζει σε προσωπική ή μικρή οικιακή χρήση και ο ξεχωριστός εισαγωγέας δεδομένων δεν περιλαμβάνεται. Δεν περιλαμβάνονται διαπιστευτήρια: εγγραφείτε αμέσως μετά την εγκατάσταση, ο πρώτος χρήστης γίνεται ιδιοκτήτης και η εγγραφή παραμένει ανοιχτή για άλλους χρήστες με τα δικά τους ξεχωριστά δεδομένα. Οι επαναλαμβανόμενες συναλλαγές εκτελούνται καθημερινά μέσα στο κοντέινερ. Τα οικονομικά δεδομένα μεταφέρονται μέσω απλού HTTP χωρίς κρυπτογράφηση: χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 289 MB."
+
+[ro-ro]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III este un manager de finanțe personale (conturi, bugete, facturi și rapoarte) cu interfață web, într-un singur container pe NAS-ul dvs. TerraMaster, împachetat din imaginea oficială de container fireflyiii/core de pe Docker Hub (AGPL-3.0-or-later). Folosește o bază de date SQLite încorporată și fișierele încărcate în folderul de date al aplicației, deci nu este nevoie de o bază externă; SQLite este potrivit pentru uz personal sau casnic redus, iar importatorul de date separat nu este inclus. Nu sunt incluse acreditări: înregistrați-vă imediat după instalare, primul utilizator devine proprietarul, iar înregistrarea rămâne deschisă pentru alți utilizatori cu date separate. Tranzacțiile recurente rulează zilnic în container. Datele financiare circulă prin HTTP simplu fără criptare: folosiți doar într-un LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare de aproximativ 289 MB."
+
+[th-th]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III คือตัวจัดการการเงินส่วนบุคคล (บัญชี งบประมาณ บิล และรายงาน) พร้อมอินเทอร์เฟซเว็บ ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กเกจจากอิมเมจคอนเทนเนอร์ fireflyiii/core อย่างเป็นทางการบน Docker Hub (AGPL-3.0-or-later) ใช้ฐานข้อมูล SQLite ในตัวและไฟล์ที่อัปโหลดในโฟลเดอร์ข้อมูลแอป จึงไม่ต้องใช้ฐานข้อมูลภายนอก SQLite เหมาะกับการใช้งานส่วนตัวหรือครัวเรือนขนาดเล็ก และไม่รวมตัวนำเข้าข้อมูลแยกต่างหาก ไม่มีการแพ็กเกจข้อมูลรับรอง: ลงทะเบียนทันทีหลังติดตั้ง ผู้ใช้คนแรกจะเป็นเจ้าของ และการลงทะเบียนยังคงเปิดสำหรับผู้ใช้รายอื่นที่มีข้อมูลแยกของตนเอง รายการที่เกิดซ้ำจะทำงานทุกวันภายในคอนเทนเนอร์ ข้อมูลทางการเงินส่งผ่าน HTTP ธรรมดาโดยไม่มีการเข้ารหัส: ใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 289 MB"
+
+[vi-vn]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III là trình quản lý tài chính cá nhân (tài khoản, ngân sách, hóa đơn và báo cáo) với giao diện web, trong một container duy nhất trên NAS TerraMaster của bạn, đóng gói từ image container fireflyiii/core chính thức trên Docker Hub (AGPL-3.0-or-later). Nó dùng cơ sở dữ liệu SQLite nhúng và các tệp đã tải lên trong thư mục dữ liệu ứng dụng, nên không cần cơ sở dữ liệu bên ngoài; SQLite phù hợp cho cá nhân hoặc hộ gia đình nhỏ, và trình nhập dữ liệu riêng không được bao gồm. Không có thông tin đăng nhập nào được đóng gói: hãy đăng ký ngay sau khi cài đặt, người dùng đầu tiên trở thành chủ sở hữu, và đăng ký vẫn mở cho người dùng khác với dữ liệu riêng tách biệt. Các giao dịch định kỳ chạy hằng ngày bên trong container. Dữ liệu tài chính truyền qua HTTP thuần không mã hóa: chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi bày ra internet. Tải xuống đầu tiên khoảng 289 MB."
+
+[id-id]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III adalah pengelola keuangan pribadi (akun, anggaran, tagihan, dan laporan) dengan antarmuka web, dalam satu kontainer di NAS TerraMaster Anda, dikemas dari image kontainer resmi fireflyiii/core di Docker Hub (AGPL-3.0-or-later). Ia menggunakan basis data SQLite tertanam dan berkas unggahan di folder data aplikasi, jadi basis data eksternal tidak diperlukan; SQLite cocok untuk penggunaan pribadi atau rumah tangga kecil, dan pengimpor data terpisah tidak disertakan. Tidak ada kredensial yang dikemas: daftar segera setelah instalasi, pengguna pertama menjadi pemilik, dan pendaftaran tetap terbuka untuk pengguna lain dengan data terpisah mereka sendiri. Transaksi berulang berjalan setiap hari di dalam kontainer. Data keuangan dikirim melalui HTTP biasa tanpa enkripsi: gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 289 MB."
+
+[ar-sa]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III هو مدير مالي شخصي (حسابات وميزانيات وفواتير وتقارير) بواجهة ويب، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُحزم من صورة حاوية fireflyiii/core الرسمية على Docker Hub (AGPL-3.0-or-later). يستخدم قاعدة بيانات SQLite مدمجة والملفات المرفوعة في مجلد بيانات التطبيق، فلا حاجة لقاعدة خارجية؛ SQLite مناسب للاستخدام الشخصي أو المنزلي الصغير، ومستورد البيانات المنفصل غير مضمن. لا توجد بيانات اعتماد محزمة: سجل فورًا بعد التثبيت، يصبح المستخدم الأول هو المالك، ويبقى التسجيل مفتوحًا لمستخدمين آخرين ببيانات منفصلة خاصة بهم. تعمل المعاملات المتكررة يوميًا داخل الحاوية. تنتقل البيانات المالية عبر HTTP عادي دون تشفير: استخدمه فقط على شبكة محلية موثوقة ولا تعرضه أبدًا للإنترنت. التنزيل الأول حوالي 289 MB."
+
+[he-il]
+name = "Firefly III"
+auth = "__PUBLISHER__"
+descript = "Firefly III הוא מנהל כספים אישי (חשבונות, תקציבים, חשבונות לתשלום ודוחות) עם ממשק אינטרנט, במיכל אחד ב-NAS TerraMaster שלך, ארוז מתמונת המיכל הרשמית fireflyiii/core ב-Docker Hub (AGPL-3.0-or-later). הוא משתמש במסד נתונים SQLite מובנה ובקבצים שהועלו בתיקיית נתוני האפליקציה, כך שאין צורך במסד חיצוני; SQLite מתאים לשימוש אישי או ביתי קטן, ומייבא הנתונים הנפרד אינו כלול. לא ארוזים פרטי כניסה: הירשם מיד לאחר ההתקנה, המשתמש הראשון הופך לבעלים, וההרשמה נשארת פתוחה למשתמשים אחרים עם נתונים נפרדים משלהם. עסקאות חוזרות פועלות מדי יום בתוך המיכל. נתונים פיננסיים עוברים ב-HTTP רגיל ללא הצפנה: השתמש רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-289 MB."
